@@ -31,30 +31,21 @@ When we started the project in 2023, we wrote [a piece](https://eweviwo.substack
 When we gave it a tech approach a year later (2024), we wrote [another piece](https://eweviwo.substack.com/p/open-sourcing-eeviwo) on why we decided to take an open source approach.
 ## Our Prior Setup
 
-The project started with podcast production as its sole aim. Its content development cycle meant we needed to refine its phases to work effectively and efficiently for us.
+Eʋeviwó began with podcast production in mind. We found that producing podcasts from start to finish required more hands than we had, so we decided to invite people to contribute through an open source approach.
 
-This brought about an interest in making it a collaborative and learning experience for more people to join. The repositories were designed to break down the project into research, production and technology. The idea was that anyone with any skill could find an area they preferred and contribute through the setup processes.
-
-Six repositories were set up for this purpose.
+Opening up the project also offered interested contributors a way to learn computer programming and open source project management. We created six repositories to organise the work around core areas such as research, production and application development, alongside other supporting work.
 ## Artificial Intelligence (AI) Emergence
 
-The emergence of AI globally meant that many businesses and digital projects needed to adjust their roadmaps to meet this paradigm shift. Learning and collaboration have been redefined to reduce human activity in the end-to-end process.
+AI has changed how people work and collaborate, and it is beginning to influence how people learn about and experience culture. This shift led us to revisit the objectives and structure we had originally set for Eʋeviwó.
 
-The project has therefore had to rethink what it means to document and learn from one's own culture. There was a list of possible scenarios, but attention needed to be given to simplicity, autonomy and purpose.
+Our aim is to take part in that shift by making the experience of Ewe culture more agentic. This is why we want to build an AI agent for Eʋeviwó.
 
-It took some time, but we (the co-founders) decided that the project, which started as an audio production exercise and has developed a culture-tech component, will be guided by the evolution of AI.
-## Building our Agent
+## Explore and contribute
 
-The project will build its own AI agent to help drive its aims and objectives. This is the part of the project that will be open sourced.
+You can take part in Eʋeviwó whether you speak Ewe fluently, are just beginning to learn, or bring skills from another field.
 
-The restructuring that followed means the earlier repositories have been removed to make way for a single repository for the development of this AI agent.
-## How to use and contribute to the project
-Anyone can use and contribute to the project through any of the following methods:
+- **Listen, learn and share:** Explore our [podcasts](https://eweviwo.org/podcasts), learn about Ewe language and culture, and share what interests you with friends, family and others.
+- **Contribute your skills:** Help with research, content production, community work, documentation or technology. Start with our [contribution guide](CONTRIBUTING.md).
+- **Help shape the AI agent:** Explore the [agent repository](https://github.com/eweviwo/agent) and contribute ideas or code as the project develops.
 
-- One can promote the project by sharing it with family and friends as much as possible.
-
-- One can [make pull requests](https://intelligent-olive-8dc.notion.site/Open-Source-Introduction-4460855a4bc14383ba0a1b990746335d) for the [development of the agent](https://github.com/eweviwo/agent).
-
-- One can reach out to any of the three teams managing the project in the areas of content, technology and administration.
-
-This project is made with love from Ghana. We certainly invite you to be part of this project. Let's build the future of cultural education.
+Made with love from Ghana. We welcome you to learn and build with us.
