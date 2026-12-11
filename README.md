@@ -22,7 +22,7 @@ There are people out there who are looking for the experience of learning someth
 To everyone described above, including Ewe people, we cordially invite you, mia woezor!
 ## What is the motivation?
 
-The founders of this project are [Woxoge](https://www.facebook.com/vdumashie) and [Dziedzorm](https://x.com/ocloothinks).
+The founders of this project are [Woxoge](https://www.facebook.com/vdumashie) and [Dziedzom](https://x.com/ocloothinks).
 
 We grew up in the city and have spent much of our lives there, and we have found gaps in our own cultural socialisation. This realisation became especially strong around 2018. Although we often laugh at ourselves for our ignorance, we realised it was not a laughing matter in the bigger picture and that we needed to do something so we could socialise our children in the future. This self-awareness spurred us to ask how we would socialise our children.
 
