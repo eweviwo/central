@@ -27,6 +27,6 @@ Maintainers should:
 
 ## Becoming a maintainer
 
-If you would like to help maintain an area, [open an issue in central](https://github.com/eweviwo/central/issues/new) titled "Maintainer interest: [area]". Tell us which area interests you, what relevant contributions or experience you bring and what responsibilities you could take on. Please leave private contact details out of the public issue.
+If you would like to help maintain an area, [open an issue in central](https://github.com/eweviwo/central/issues/new) titled "Maintainer interest: [area]" to start a conversation with the current maintainer. Existing maintainers may also invite contributors who have shown interest and care for an area. Share relevant contributions or experience and the responsibilities you could take on. Please leave private contact details out of the public issue.
 
-The current maintainer will discuss the scope with you and arrange a handover or shared ownership. Once agreed, we will update this page and [CONTRIBUTING.md](CONTRIBUTING.md) so contributors know who to contact.
+Together, we will agree on the scope and whether to share or hand over responsibility. Once agreed, we will update this page and [CONTRIBUTING.md](CONTRIBUTING.md) so contributors know who to contact.
