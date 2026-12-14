@@ -1,33 +1,29 @@
-# General Contribution
+# Contributing to Eʋeviwó
 
-The project welcomes anyone to make a contribution.
+Eʋeviwó welcomes people who want to learn about Ewe language and culture and help others do the same. Choose an area that interests you. You do not need to speak Ewe fluently or know how to code to take part.
 
-This page explains the general contribution guidelines. Respective repositories may have additional contribution guidelines but that will be an extension to this document. The guidelines on this page will seek continuous improvement as the project matures. 
+## Ways to contribute
 
-Contributions are divided in levels. Some contributors will belong to teams. Teams will partly influence the direction of the project in the abscence of a matured governance model. 
+### Research
 
-It is alright to start your contribution from the first step (App User). However, if one is technically proficient to contribute on a higher level, you are eoncuraged to find a way to climb up the guideline structure. The contribution levels are as follows;
+Help explore Ewe language, history and culture by suggesting questions, finding sources or reviewing material for accuracy. To begin, [open an issue in central](https://github.com/eweviwo/central/issues/new) with one topic or question, why it matters and any sources you have. [@ocloobuilds](https://github.com/ocloobuilds), the Research maintainer, will help define the scope and coordinate a review before findings are used in project content.
 
-### Interested Contributor
-- You are encouraged to consume the few produced content on [our Linktree](https://linktr.ee/eweviwo). 
-- Evangelise the project to attract new audience. 
+### Podcast production
 
-### Upcoming Contributors
-- Assist in documentation on any repository.
-- Assist in triage. 
-- Fixing minor issues on any repository.
+Help bring Eʋeviwó episodes to life as a presenter or producer. To get started, apply through the [presenter form](https://forms.gle/mKQw99K32pciQDcg9) or [producer form](https://forms.gle/Nh4ZeKsctaxejBxf8). [@ocloobuilds](https://github.com/ocloobuilds), the Podcast production maintainer, reviews applications and coordinates the next steps.
 
-### Level Contributors
-- Add features to any repository.
-- Assisting with project infrastructure development. 
+### Documentation
 
-### Maintainer
-- Committing code.
-- Implementing project infrastructure details.
+Help make Eʋeviwó's guides and project information clear and current. To get started, [open an issue in central](https://github.com/eweviwo/central/issues/new) describing one error, unclear explanation or missing instruction. You can also submit a pull request in the repository containing the document. [@ocloobuilds](https://github.com/ocloobuilds), the Documentation maintainer, reviews the suggestion and coordinates the update.
 
-### Core Contributor
-Core contributors will consist of three teams. Teams are Engineering, Community and Content. 
-- Engineering team will cater for the project's technical infrastructure. 
-- Community team will cater for the overall community engagement effort.
-- Content team will cater for the content experience. 
+### Community work
 
+Help Eʋeviwó connect with Ewe speakers, learners and others interested in the culture. This can include sharing episodes, welcoming newcomers, gathering feedback and suggesting outreach activities. To get started, [open an issue in central](https://github.com/eweviwo/central/issues/new) with one idea or piece of feedback. [@ocloobuilds](https://github.com/ocloobuilds), the Community maintainer, will help assess it and coordinate the next steps.
+
+### Programming
+
+Interested in helping build Eʋeviwó's AI agent? Visit the [agent repository](https://github.com/eweviwo/agent) to explore the project and see how you can help. [@ocloobuilds](https://github.com/ocloobuilds) will coordinate technical contributions for now.
+
+## Grow into ownership
+
+As Eʋeviwó grows, we hope more contributors will help guide its work. If you would like to take responsibility for an area and support other contributors, read [how to become a maintainer](MAINTAINERS.md#becoming-a-maintainer). We welcome people who want to share ownership of the project.
