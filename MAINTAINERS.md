@@ -18,7 +18,7 @@ These responsibilities can be shared or handed over as more people become involv
 
 Maintainers should:
 
-- Follow the [Code of Conduct](CODE%20OF%20CONDUCT.md) and help others participate respectfully.
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md) and help others participate respectfully.
 - Respond to contributions, clarify their scope and explain the next step.
 - Review work for quality and accuracy, seeking other perspectives when needed.
 - Give clear feedback and explain decisions.
