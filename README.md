@@ -44,7 +44,7 @@ Our aim is to take part in that shift by making the experience of Ewe culture mo
 
 You can take part in Eʋeviwó whether you speak Ewe fluently, are just beginning to learn, or bring skills from another field.
 
-- **Listen, learn and share:** Explore our [podcasts](https://eweviwo.org/podcasts), learn about Ewe language and culture, and share what interests you with friends, family and others.
+- **Listen, learn and share:** Explore our [podcasts](https://eweviwo.org/), learn about Ewe language and culture, and share what interests you with friends, family and others.
 - **Contribute your skills:** Help with research, content production, community work, documentation or technology. Start with our [contribution guide](CONTRIBUTING.md).
 - **Help shape the AI agent:** Explore the [agent repository](https://github.com/eweviwo/agent) and contribute ideas or code as the project develops.
 
