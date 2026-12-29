@@ -52,6 +52,6 @@ Made with love from Ghana. We welcome you to learn and build with us.
 
 ## License
 
-Eʋeviwó's original writing in [README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), [MAINTAINERS.md](MAINTAINERS.md) and [ACKNOWLEDGEMENT.md](ACKNOWLEDGEMENT.md) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Please credit Eʋeviwó, link to the license and indicate any changes.
+Eʋeviwó's original writing in [README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), [MAINTAINERS.md](MAINTAINERS.md), [ACKNOWLEDGEMENT.md](ACKNOWLEDGEMENT.md) and [CHANGELOG.md](CHANGELOG.md) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Please credit Eʋeviwó, link to the license and indicate any changes.
 
 This license does not cover the [Code of Conduct](CODE_OF_CONDUCT.md), which is adapted from Contributor Covenant 1.4, or third-party material, podcast recordings, and the Eʋeviwó name and logo.
